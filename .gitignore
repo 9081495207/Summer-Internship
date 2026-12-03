@@ -1,0 +1,12 @@
+# Track only .gitignore and Tasks/
+/*
+!.gitignore
+!Tasks/
+
+# Exclude OS and Python/Jupyter artifacts
+.DS_Store
+**/.DS_Store
+.ipynb_checkpoints/
+**/.ipynb_checkpoints/
+__pycache__/
+*.pyc
