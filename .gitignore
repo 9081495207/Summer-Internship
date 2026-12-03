@@ -1,7 +1,8 @@
-# Track only .gitignore and Tasks/
+# Track only .gitignore, Tasks/, and the final report PDF
 /*
 !.gitignore
 !Tasks/
+!24DIT027_Summer_Internship_FinalReport.pdf
 
 # Exclude OS and Python/Jupyter artifacts
 .DS_Store
