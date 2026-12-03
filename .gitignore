@@ -1,8 +1,16 @@
-# Track only .gitignore, Tasks/, and the final report PDF
+# Track only .gitignore, Tasks/, final report PDF, presentation, and selected certificates
 /*
 !.gitignore
 !Tasks/
 !24DIT027_Summer_Internship_FinalReport.pdf
+!Summer-Internship-Data-Science-at-Sparks-To-Ideas.pptx
+!Certificates/
+
+# Exclude everything in Certificates/ except the 3 requested PDFs
+/Certificates/*
+!/Certificates/24DIT027_INTERNSHIP_COMPLETION_CERTIFICATE.pdf
+!/Certificates/24DIT027_INTERNSHIP_OFFER_LETTER.pdf
+!/Certificates/Certificate-5th Sem.pdf
 
 # Exclude OS and Python/Jupyter artifacts
 .DS_Store
