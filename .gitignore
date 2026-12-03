@@ -1,6 +1,7 @@
-# Track only .gitignore, Tasks/, final report PDF, presentation, and selected certificates
+# Track only .gitignore, README.md, Tasks/, final report PDF, presentation, and selected certificates
 /*
 !.gitignore
+!README.md
 !Tasks/
 !24DIT027_Summer_Internship_FinalReport.pdf
 !Summer-Internship-Data-Science-at-Sparks-To-Ideas.pptx
